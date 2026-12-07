@@ -39,7 +39,7 @@
 		"moment-timezone": "^0.6.6",
 		"mongoose": "^9.13.2",
 		"node-cron": "^4.6.0",
-		"openai": "^7.65.0"
+		"openai": "^7.69.0"
 	},
 	"engines": {
 		"node": ">=16.11.0"
